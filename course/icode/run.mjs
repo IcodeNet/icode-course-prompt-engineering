@@ -5,6 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, resolve, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ensureEnginePinned, readPin, setupEngine, syncEngine } from "./engine-lib.mjs";
+import { choosePorts } from "./ports.mjs";
 import { useCourseVenv } from "./python-env.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -62,11 +63,24 @@ function trackArgs(args) {
   return ["--track", fallback];
 }
 
+// Another program may already use one of the workshop's ports: start on the next free one and say so.
+let ports = {};
+if (command === "start") {
+  try {
+    const chosen = await choosePorts();
+    ports = chosen.settings;
+    for (const message of chosen.messages) console.log(message);
+  } catch (error) {
+    console.error(error.message);
+    process.exit(1);
+  }
+}
+
 const passed = process.argv.slice(2);
 // The Python adapter runs `python3 -m pytest`: the course's virtual environment (course/.venv) comes first on PATH.
 const child = spawn(process.execPath, [join(engine, "packages/cli/bin.mjs"), ...passed, ...trackArgs(passed), "--content", root], {
   stdio: "inherit",
-  env: useCourseVenv(root, { ...process.env }),
+  env: useCourseVenv(root, { ...process.env, ...ports }),
 });
 for (const signal of ["SIGINT", "SIGTERM"]) process.on(signal, () => child.kill(signal));
 child.on("exit", (code) => {
