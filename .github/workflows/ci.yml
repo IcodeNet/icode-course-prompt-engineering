@@ -1,5 +1,5 @@
 name: CI
-# Small on purpose: a private repository on the free GitHub plan has 2,000 Actions minutes a month. Tests use fake chat
+# Small on purpose: every pull request runs it. Tests use fake chat
 # models only, so the job needs no API key, no Ollama and no model download. A run takes a few minutes; a newer push
 # to the same branch cancels the run in progress.
 on:

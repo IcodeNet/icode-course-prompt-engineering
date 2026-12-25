@@ -22,12 +22,12 @@ A recap closes the course. Each lesson has a concept, the theory with links to t
 
 ## Where this course fits
 
-This course is an early step on the iCode path to becoming an expert AI engineer. Each course uses what the one before it teaches:
+This course is an early step on the iCode path to becoming an expert AI engineer. Each course stands on its own. This is the order we suggest:
 
 1. [Homer AI](https://github.com/IcodeNet/homer-ai): build a small language model, to see what is inside one.
 2. **Prompt engineering with local models** (this course): get reliable answers from a model, and measure them.
 3. [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course): give a model tools, memory and your own documents.
-4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): test agents properly, with larger sets of cases.
+4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): build an agent and test it with golden sets (cases with trusted answers), model judges and traces. The code is in TypeScript.
 5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): search and grounded answers on a cloud service.
 
 You can start here. Homer AI helps with the theory in lesson 1, but you do not need it.

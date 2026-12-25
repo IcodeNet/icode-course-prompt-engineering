@@ -10,15 +10,15 @@ Two ideas follow, and the whole course rests on them:
 - **The model offers a list of options, not one answer.** Settings such as temperature decide how to choose from the list.
 
 ```text
-"The sea is"  ──►  model  ──►  warm    71%
-                               calm    26%
-                               purple   4%
+"After sunset, the pool looks"  ──►  model  ──►  warm    71%
+                                                 calm    26%
+                                                 purple   4%
 pick one, add it to the text, and repeat
 ```
 
 ## Theory
 
-**Tokens.** Models read and write **tokens**: common pieces of text, often a short word or part of a longer one. Limits are counted in tokens. The **context window** is how many tokens the model can consider at once, prompt and answer together.
+**Tokens.** Models read and write **tokens**: chunks that turn up often in writing: whole short words, word endings, punctuation. Limits are counted in tokens. The **context window** is how many tokens the model can consider at once, prompt and answer together.
 
 **From scores to probabilities.** For every token it knows, the model produces a score, called a **logit**. A higher score means a better fit. The **softmax** function turns scores into probabilities that add up to 1:
 
@@ -48,7 +48,7 @@ After either cut, the remaining probabilities are rescaled to add up to 1. Progr
 
 **Length.** Ollama's `num_predict` is the most tokens an answer can have. It is a hard stop, not a request: the model does not know about it, so an answer can end in the middle of a sentence. To get a short answer, ask for one in the prompt.
 
-**Chat models.** `llama3.2` is trained further to follow instructions, and Ollama wraps your text in a chat format before the model sees it. So "The sea is" may get a comment or a question back, not a plain continuation. Underneath, it is still predicting the next token.
+**Chat models.** `llama3.2` is trained further to follow instructions, and Ollama wraps your text in a chat format before the model sees it. So "After sunset, the pool looks" may get a comment or a question back, not a plain continuation. Underneath, it is still predicting the next token.
 
 **Running it locally.** [Ollama](https://ollama.com/download) is a free program that runs models on your own computer. There is no account and no charge, and your text stays on your machine. `ChatOllama`, from the `langchain-ollama` package, connects Python to it.
 

@@ -1,6 +1,6 @@
 """Lesson 1: how a model picks its next word.
 
-Run it with Ollama running: `python main.py "The sea in Rhodes is"`.
+Run it with Ollama running: `python main.py "After sunset, the hotel pool looks"`.
 """
 
 import math
@@ -51,7 +51,7 @@ def keep_top_p(probabilities: dict[str, float], p: float) -> dict[str, float]:
 
 
 def main() -> None:
-    prompt = " ".join(sys.argv[1:]) or "Finish this sentence in at most 12 words: The sea in Rhodes is"
+    prompt = " ".join(sys.argv[1:]) or "Finish this sentence in at most 12 words: After sunset, the hotel pool looks"
     for temperature in (0.0, 0.0, 1.2, 1.2):
         print(f"temperature {temperature}: {complete(make_model(temperature, max_tokens=60), prompt)}\n")
 

@@ -17,8 +17,8 @@ def test_make_model_passes_the_settings_to_ollama():
 
 def test_complete_sends_the_prompt_and_returns_clean_text():
     model = scripted("  warm and calm.\n")
-    assert complete(model, "The sea is") == "warm and calm."
-    assert model.prompts == ["The sea is"]
+    assert complete(model, "After sunset, the pool looks") == "warm and calm."
+    assert model.prompts == ["After sunset, the pool looks"]
 
 
 @pytest.mark.parametrize("blank", ["", "  ", "\n"])
