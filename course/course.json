@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Prompt engineering with local models",
+  "subtitle": "Learn what to put in front of a language model, and how to check that it was enough.",
   "repository": "https://github.com/IcodeNet/icode-course-prompt-engineering",
   "tracks": [
     {

@@ -39,8 +39,11 @@ for (const id of course.ids) if (!(await isRecap(id))) ordered.push(id);
 assert.deepEqual(ordered, [...ordered].sort(), "course.json must list steps in ascending ID order (recap steps excepted)");
 
 // A course opens with an introduction, before any lesson: Module 0, whose first step states the goal, explains the main
-// terms and shows where the course fits. The three paragraphs start with these exact words.
+// terms and shows where the course fits. The course home page (exercises/README.md) says the same in short. On both,
+// the three paragraphs start with these exact words.
 const OPENING = ["**The goal.**", "**The main terms.**", "**Where this course fits.**"];
+const homePage = await readFile(join(root, "exercises", "README.md"), "utf8").catch(() => "");
+for (const words of OPENING) assert.ok(homePage.includes(words), `the course home page, exercises/README.md, needs a paragraph that starts with ${words}`);
 const [firstModule] = JSON.parse(await readFile(join(root, "course.json"), "utf8")).modules;
 assert.match(firstModule.title, /^Module 0 · /, "the first module must be the introduction, titled \"Module 0 · ...\"");
 const opening = await readFile(join(root, "exercises", course.ids[0], "README.md"), "utf8");

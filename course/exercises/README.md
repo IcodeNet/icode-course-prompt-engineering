@@ -1,0 +1,21 @@
+A language model knows a great deal about the world and nothing about your work: not your prices, your rules or your customers.
+
+**The goal.** Take a vague task, turn it into a reliable request to a model, check what comes back, and show with numbers that it works.
+
+**The main terms.**
+
+| Term | The question it answers |
+|---|---|
+| Prompt engineering | How do I ask? |
+| In-context learning | How does the model pick up my task from what is in front of it? |
+| Context engineering | What should the model see, and what should stay out? |
+
+**Where this course fits.** It is the base for the later courses on the path to becoming an AI engineer.
+
+1. [Homer AI](https://github.com/IcodeNet/homer-ai): what is inside a model. Useful first, not required.
+2. **This course:** ask well, choose the context, check and measure.
+3. [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course): build agents that use tools.
+4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): test those agents.
+5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): find the right context among many documents.
+
+**Before you start:** simple Python, and a free model on your own computer. The first step, **Start here**, explains all of this with examples.

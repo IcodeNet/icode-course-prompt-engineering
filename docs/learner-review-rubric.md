@@ -11,6 +11,8 @@ Read the course as a new learner would, before any code check. After the first s
 3. How do the lessons lead to the goal?
 4. Where does this course sit on the path to becoming an AI engineer: what comes before it, and what comes next?
 
+Open the course home page too, the first screen after `npm start`. It gives the goal, the main terms and the path in short, and the outline is still easy to reach.
+
 If any answer is no, the course is not ready, whatever its other scores. This check is part of the first review of every new course, and is never left for later. An automatic test (`npm test`) checks that the opening exists. Only a reader can tell whether it is any good.
 
 ## How to score
