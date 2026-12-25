@@ -2,7 +2,7 @@
 
 ## Concept
 
-Some things are easier to show than to describe. A **one-shot prompt** includes one worked example before the real question. A **few-shot prompt** includes several, usually between two and eight.
+A clear instruction cannot carry every rule. Some things are easier to show than to describe. A **one-shot prompt** includes one worked example before the real question. A **few-shot prompt** includes several, usually between two and eight.
 
 Picture a hotel that sorts messages into three queues: `fix`, `bring` and `answer`. "Is the air conditioning meant to make that noise?" looks like a question for `answer`. This hotel sends it to `fix`, because something is broken. One example makes that rule clear.
 
@@ -15,7 +15,7 @@ new message ──► ?      the model continues the pattern
 
 ## Theory
 
-**In-context learning.** The model picks up the pattern from the prompt alone. This is **in-context learning**, made famous by the GPT-3 paper, [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165). Nothing in the model changes: its **weights** (the numbers it learned in training) stay the same, and the next request starts from zero. That is why the examples travel with every request, and why each one costs reading time and space.
+**In-context learning.** This is the effect from the introduction, now in use: the model picks up the pattern from the prompt alone. It is called **in-context learning**, and was made famous by the GPT-3 paper, [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165). Nothing in the model changes: its **weights** (the numbers it learned in training) stay the same, and the next request starts from zero. That is why the examples travel with every request, and why each one costs reading time and space.
 
 This is different from **fine-tuning**, which trains the model further and does change its weights.
 

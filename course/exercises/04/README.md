@@ -2,6 +2,8 @@
 
 ## Concept
 
+Examples teach a pattern. A pattern is not enough when the answer takes several steps.
+
 Ask someone for 17 × 24 "right now" and they guess. Give them paper and they get it. **Chain-of-thought** (CoT) prompting gives a model the paper: you ask for the steps first and the answer last.
 
 ```text

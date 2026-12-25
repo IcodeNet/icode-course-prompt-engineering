@@ -2,7 +2,7 @@
 
 ## Concept
 
-A model knows a lot in general and nothing about your hotel. Ask "How much is a late check-out?" and it may invent a believable price. The fix is to put the facts in the prompt and tell the model to use only those. This is called **grounding**.
+Your prompts are now clear and easy to reuse. They still cannot supply a fact that the model has never seen. Ask "How much is a late check-out?" and it may invent a believable price. The fix is to put the facts in the prompt and tell the model to use only those. This is called **grounding**. It is context engineering, from the introduction, in use.
 
 Two everyday tasks work this way: **summarising** a text, and **answering questions** from it.
 

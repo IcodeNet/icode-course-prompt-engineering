@@ -2,6 +2,8 @@
 
 ## Concept
 
+Every lesson so far gave advice. None of it proved that one prompt is better than another.
+
 You have two prompts. You try each on one message, and the second looks better. Is it? One example cannot tell you. It may be luck, and the new prompt may have broken a message you did not try.
 
 An **evaluation** (or **eval**) answers the question with evidence: a fixed set of messages with known answers, a score for each prompt, and a list of what each got wrong.

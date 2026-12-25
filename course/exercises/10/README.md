@@ -1,11 +1,12 @@
 # Recap: what we learned
 
-The course has one idea underneath it: a model predicts likely text, so you shape what is likely, check what comes back, and measure whether it helped.
+The introduction set the goal: turn a vague task into a reliable request, check what comes back, and show with numbers that it works. One idea sits underneath all of it. A model predicts likely text, so you choose its context to shape what is likely, then check and measure the result.
 
 ## What each step solved
 
 | Lesson | The problem | What you built | What changes in production |
 |---|---|---|---|
+| Start here | A model knows nothing about your work | A context that fits a limit | Choose the context for each request, and record what was sent |
 | 1. How a model picks its next word | Settings felt like magic | Softmax, `top_k` and `top_p` in plain Python | Record the model and settings beside every result |
 | 2. Zero-shot prompts | Vague requests get vague replies | A four-part instruction and a strict parser | Decide what happens to a `None`: retry, or ask a person |
 | 3. One-shot and few-shot prompts | Some rules are hard to put into words | Balanced examples as a conversation | Review examples like code, because they hold your rules |
@@ -56,6 +57,7 @@ explanation: >-
 ## Further reading
 
 - [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165): the GPT-3 paper, on learning from examples in a prompt.
+- [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), and [Lost in the Middle](https://arxiv.org/abs/2307.03172): choosing what a model sees, and why more is not always better.
 - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903), and [Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916).
 - [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171).
 - [Rethinking the Role of Demonstrations](https://arxiv.org/abs/2202.12837) and [Calibrate Before Use](https://arxiv.org/abs/2102.09690): what examples really teach, and how they mislead.
