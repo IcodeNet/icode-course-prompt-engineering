@@ -10,8 +10,6 @@ So one question decides whether an AI product works: **what do you put in front 
 
 **How it runs.** The examples follow an invented hotel, because its problems are easy to picture: sorting messages, answering guests, reading reviews. Everything runs on your own computer with a free model. You build each technique yourself in a few short functions, then try it.
 
-**New to Icode Workshop?** Watch how it works before you go on: the [short video](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-90s.mp4) (1 minute 24 seconds) or the [full tour](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-3min.mp4) (3 minutes 20 seconds). Both show how to read a lesson, run the tests, reset your code and compare it with the solution. They are filmed in another iCode course, so the lessons look different and the buttons are the same. The voice is AI-generated, and [captions](https://github.com/IcodeNet/Icode-workshop/tree/main/docs/video) are available.
-
 ```text
 Start here     what the model sees, and why it matters
 Lesson 1       how a model picks its next word
@@ -26,6 +24,8 @@ Recap          the whole picture
 Lessons 2 to 5 are about how to ask, and lesson 3 is where in-context learning does the work. Lesson 7 is context engineering in use: you choose the facts that the model sees.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and small classes). You need no machine learning. Lessons 1 and 5 use a little maths, and each explains it with a worked table.
+
+**New to Icode Workshop?** Watch how it works before you go on: the [short video](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-90s.mp4) (1 minute 24 seconds) or the [full tour](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-3min.mp4) (3 minutes 20 seconds). Both show how to read a lesson, run the tests, reset your code and compare it with the solution. They are filmed in another iCode course, so the lessons look different and the buttons are the same. The voice is AI-generated, and [captions](https://github.com/IcodeNet/Icode-workshop/tree/main/docs/video) are available.
 
 The next page explains the three ideas behind the answer: prompt engineering, in-context learning and context engineering.
 
