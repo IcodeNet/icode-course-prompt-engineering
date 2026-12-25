@@ -43,6 +43,11 @@ def test_extract_answer_returns_none_when_the_line_has_no_number():
     assert extract_answer("Answer: it depends") is None
 
 
+@pytest.mark.parametrize("line", ["Answer: 48 - 33 = 15", "Answer: 3/4"])
+def test_extract_answer_returns_none_when_the_line_has_more_than_one_number(line):
+    assert extract_answer(line) is None
+
+
 def test_solve_keeps_the_working_and_the_answer():
     model = scripted("36 booked, 31 after 5 cancel.\nAnswer: 15")
     assert solve(model, "How many?") == Solution("36 booked, 31 after 5 cancel.\nAnswer: 15", 15)

@@ -14,6 +14,8 @@ from langchain_ollama import ChatOllama
 
 MODEL_NAME = os.environ.get("COURSE_CHAT_MODEL", "").strip() or "llama3.2"
 NOT_FOUND = "NOT_FOUND"
+# An opening or closing source tag, whatever its capital letters or spaces.
+SOURCE_TAG = re.compile(r"<\s*/?\s*source\s*>", re.IGNORECASE)
 GUIDE = """Breakfast is served from 7:00 to 10:30 on the terrace. Check-out is at 11:00.
 A late check-out until 14:00 costs 30 euros and depends on availability.
 Dogs under 10 kg are welcome in garden rooms for 15 euros a night. The pool closes at 20:00."""
@@ -36,7 +38,8 @@ def make_model() -> BaseChatModel:
 def mark_source(text: str) -> str:
     """Put the text between <source> and </source>, each tag on its own line.
 
-    Any "<source>" or "</source>" already in the text is removed first, so the text cannot close the block early.
+    Remove everything that matches `SOURCE_TAG` first, so the text cannot close the block early. Repeat until no tag is
+    left, because removing one tag can join the pieces of another.
     """
     raise NotImplementedError("Not implemented: mark_source")
 

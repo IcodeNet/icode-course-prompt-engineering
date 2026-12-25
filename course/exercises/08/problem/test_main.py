@@ -41,20 +41,9 @@ def test_run_query_refuses_anything_but_a_select(sql):
     assert connection.execute("SELECT count(*) FROM bookings").fetchone() == (3,)
 
 
-def test_the_database_itself_refuses_changes_while_a_query_runs():
-    seen = []
-
-    class Spy:
-        def __init__(self, connection):
-            self.connection = connection
-
-        def execute(self, sql):
-            seen.append(self.connection.execute("PRAGMA query_only").fetchone()[0])
-            return self.connection.execute(sql)
-
+def test_the_database_is_read_only_while_a_query_runs():
     connection = make_database()
-    run_query(Spy(connection), "SELECT 1")
-    assert 1 in seen, "PRAGMA query_only must be ON when the SELECT runs"
+    assert run_query(connection, "SELECT * FROM pragma_query_only") == [(1,)], "query_only must be ON for the SELECT"
     connection.execute("INSERT INTO rooms VALUES (301, 'suite', 220)")
 
 

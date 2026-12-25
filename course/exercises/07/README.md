@@ -84,7 +84,7 @@ explanation: >-
 
 Both templates are written for you. Write four functions:
 
-- `mark_source(text)` puts the text between tags, after removing any tags inside it.
+- `mark_source(text)` puts the text between tags, after removing any tags inside it. `SOURCE_TAG` is written for you. Think about what is left when one tag is hidden inside another.
 - `summarise(model, text, sentences)` and `answer_from(model, text, question)` each run a chain, as in lesson 6.
 - `invented_numbers(source, reply)` finds numbers that are not in the source.
 

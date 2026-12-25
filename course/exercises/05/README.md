@@ -14,7 +14,7 @@ The idea: there are many ways to be wrong, and they scatter. Correct routes tend
 
 ## Theory
 
-**Where it comes from.** [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171) replaces one greedy chain of thought with several sampled ones and a vote. It reports a gain of 17.9% on GSM8K, a well-known set of school maths problems.
+**Where it comes from.** [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171) replaces one greedy chain of thought with several sampled ones and a vote. It reports a gain of 17.9 percentage points on GSM8K, a well-known set of school maths problems.
 
 **It needs variety.** At temperature 0 the model takes its top token every time, so five replies are one reply repeated. This lesson uses 0.7: enough to take different routes, and not so much that the text falls apart.
 

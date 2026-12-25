@@ -46,8 +46,8 @@ def make_model() -> BaseChatModel:
 def extract_answer(reply: str) -> float | None:
     """The reader from lesson 4."""
     answers = re.findall(r"^[\s*]*answer[\s*]*:(.*)$", reply, re.IGNORECASE | re.MULTILINE)
-    number = re.search(r"-?\d[\d,]*(?:\.\d+)?", answers[-1]) if answers else None
-    return float(number.group().replace(",", "")) if number else None
+    numbers = re.findall(r"-?\d[\d,]*(?:\.\d+)?", answers[-1]) if answers else []
+    return float(numbers[0].replace(",", "")) if len(numbers) == 1 else None
 
 
 def sample_answers(model: BaseChatModel, question: str, count: int) -> list[float | None]:

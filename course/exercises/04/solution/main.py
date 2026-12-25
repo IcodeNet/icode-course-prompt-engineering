@@ -57,12 +57,13 @@ def extract_answer(reply: str) -> float | None:
 
     Models write numbers in many ways: `15`, `15 rooms`, `**15**`, `£1,250.50` and `-3` are all accepted. Capital
     letters and asterisks around "Answer:" do not matter. Numbers in the working are never used.
+    A line with more than one number, such as `48 - 33 = 15`, is unclear, so it also gives `None`.
     """
     answers = re.findall(r"^[\s*]*answer[\s*]*:(.*)$", reply, re.IGNORECASE | re.MULTILINE)
     if not answers:
         return None
-    number = re.search(r"-?\d[\d,]*(?:\.\d+)?", answers[-1])
-    return float(number.group().replace(",", "")) if number else None
+    numbers = re.findall(r"-?\d[\d,]*(?:\.\d+)?", answers[-1])
+    return float(numbers[0].replace(",", "")) if len(numbers) == 1 else None
 
 
 def solve(model: BaseChatModel, prompt: str) -> Solution:

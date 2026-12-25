@@ -15,7 +15,7 @@ Build **Prompt engineering with local models** as an Icode Workshop course in `c
 3. **No keys in CI.** CI has no API key and no Ollama, and a lesson's tests pass without either. Keep CI small: it runs on every pull request.
 4. **British English** in every learner-facing word: colour, behaviour, organisation, catalogue, licence (noun), artefact. Code identifiers keep the libraries' own spelling.
 5. **Present tense only.** Lessons, READMEs, docs, code comments, test names and UI text describe what exists now and why, as if written fresh today. Never mention history: no "was step NN", "formerly", "renamed", "replaces", "moved from", "previously", "now does X instead of Y", and no references to old commits. Name planned work only as a plan ("Lesson 9 covers measuring"). History belongs in commit messages and PR descriptions.
-6. **Explain every term** the first time a lesson uses it, in plain English: LLM, token, tool call, checkpoint, middleware, RAG, MCP and the rest. Keep the technical term; add the explanation beside it.
+6. **Explain every term** the first time a lesson uses it, in plain English: LLM, token, logit, softmax, runnable, RAG and the rest. Keep the technical term; add the explanation beside it.
 7. **Public repository, learner-facing content.** Course files carry no internal project names, ticket numbers, tooling names or planning references. A learner can read every word.
 
 ## Course structure

@@ -13,7 +13,7 @@ body:
     attributes:
       label: Step
       description: The step number and title, as the step header shows them.
-      placeholder: "1.1 Turn titles into URL slugs"
+      placeholder: "1.1 How a model picks its next word"
     validations:
       required: true
   - type: textarea

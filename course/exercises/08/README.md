@@ -32,7 +32,7 @@ A system message is not a lock. A determined user can sometimes talk a model out
 2. **Limit the database.** `PRAGMA query_only = ON` tells SQLite to refuse every change. In a real system, connect with an account that can only read.
 3. **Limit the data.** This lesson uses an invented database in memory.
 
-The second layer matters most, because it does not depend on your code understanding SQL. A check on text can be fooled. A read-only connection cannot write.
+The second layer matters most, because it does not depend on your code understanding SQL. A check on text can be fooled. A read-only connection cannot write. `query_only` is a switch on a connection that could otherwise write, so an account with no permission to write is stronger still.
 
 **A query that runs can still be wrong.** It may count nights when you asked for bookings. Look at the SQL and at a few rows before you trust a result.
 

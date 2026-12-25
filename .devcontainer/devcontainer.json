@@ -14,7 +14,7 @@
   // keep it private, the default: the engine accepts only these exact forwarded origins.
   // The API (4317) stays behind the UI's proxy and accepts only loopback Host headers, so it is never forwarded.
   // Ollama is not installed here: the tests use fake models. To try a real model in the codespace, run
-  // `bash .devcontainer/install-ollama.sh` (see the README). A codespace has no graphics card, so a model answers slowly.
+  // `bash .devcontainer/install-ollama.sh` (its first lines explain what it does). A codespace has no graphics card, so a model answers slowly.
   "forwardPorts": [5173, 4318],
   "portsAttributes": {
     "5173": { "label": "Workshop", "onAutoForward": "openBrowser" },

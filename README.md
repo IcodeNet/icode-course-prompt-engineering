@@ -20,6 +20,18 @@ There is **no account, no API key and no charge**. The models run through [Ollam
 
 A recap closes the course. Each lesson has a concept, the theory with links to the research, check questions with explained answers, and a coding task with tests.
 
+## Where this course fits
+
+This course is an early step on the iCode path to becoming an expert AI engineer. Each course uses what the one before it teaches:
+
+1. [Homer AI](https://github.com/IcodeNet/homer-ai): build a small language model, to see what is inside one.
+2. **Prompt engineering with local models** (this course): get reliable answers from a model, and measure them.
+3. [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course): give a model tools, memory and your own documents.
+4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): test agents properly, with larger sets of cases.
+5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): search and grounded answers on a cloud service.
+
+You can start here. Homer AI helps with the theory in lesson 1, but you do not need it.
+
 ## What you need
 
 - **Python 3.11 or later**, from [python.org](https://www.python.org/downloads/).

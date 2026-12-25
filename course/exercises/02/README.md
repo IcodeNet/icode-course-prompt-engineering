@@ -31,6 +31,8 @@ Anything you leave out, the model decides for you. If you do not name the labels
 
 What the parser does when it is unsure matters most. "It is positive, not negative" names two labels, so guessing is wrong. Returning `None` lets your program try again or ask a person. A wrong label that looks right is worse than no label.
 
+This parser has a limit. It looks for label words and does not understand "not", so "It is not positive" still gives `positive`. Asking for the label only makes such replies rare, and lesson 9 shows how to find out how rare.
+
 **When zero-shot is not enough.** Expect trouble when your labels have a private meaning ("priority 2"), when the format is unusual, or when the task takes several steps. Lesson 3 adds examples for the first two. Lesson 4 adds reasoning for the third.
 
 ## Check questions

@@ -52,6 +52,7 @@ def extract_answer(reply: str) -> float | None:
 
     Models write numbers in many ways: `15`, `15 rooms`, `**15**`, `£1,250.50` and `-3` are all accepted. Capital
     letters and asterisks around "Answer:" do not matter. Numbers in the working are never used.
+    A line with more than one number, such as `48 - 33 = 15`, is unclear, so it also gives `None`.
     """
     raise NotImplementedError("Not implemented: extract_answer")
 
