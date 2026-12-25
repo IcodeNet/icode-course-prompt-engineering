@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Summarising, and answering from a text",
+  "description": "Ground answers in a text, let the model say it does not know, and check its numbers with code.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement mark_source, summarise, answer_from and invented_numbers in main.py, then run the tests."
+}

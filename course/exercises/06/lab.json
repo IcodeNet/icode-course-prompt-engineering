@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Prompt templates and chains",
+  "description": "Join a template, a model and your own function into one chain with LangChain.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement missing_values, tidy, build_chain and run_all in main.py, then run the tests."
+}

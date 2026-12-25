@@ -1,0 +1,74 @@
+# Prompt engineering with local models
+
+A hands-on course on why prompts work, for people who can read simple Python. You learn the theory of each technique, build it in a few short functions, then try it on a free model that runs on your own computer.
+
+There is **no account, no API key and no charge**. The models run through [Ollama](https://ollama.com/download), and what you type stays on your machine. The tests use a fake model with answers written in advance, so they run without Ollama too.
+
+## The lessons
+
+| # | Lesson | The idea | You build |
+|---|---|---|---|
+| 1 | How a model picks its next word | Tokens, temperature, top_k and top_p | The sampling maths, in plain Python |
+| 2 | Zero-shot prompts | An instruction with no examples | A clear prompt, and a parser that refuses to guess |
+| 3 | One-shot and few-shot prompts | Learning from examples in the prompt | Balanced examples, written as a conversation |
+| 4 | Chain-of-thought prompts | Working before answers | A step-by-step prompt and an answer reader |
+| 5 | Self-consistency | Ask several times and vote | The vote, and the maths of when it helps |
+| 6 | Prompt templates and chains | Keep the words apart from the data | A LangChain chain with your own function in it |
+| 7 | Summarising, and answering from a text | Grounding, and "I don't know" | Grounded answers, checked for invented numbers |
+| 8 | Roles, and generating code | System messages, and running code safely | A question turned into a read-only database query |
+| 9 | Measuring a prompt | Evidence, not impressions | A score, the mistakes, and a rule for switching |
+
+A recap closes the course. Each lesson has a concept, the theory with links to the research, check questions with explained answers, and a coding task with tests.
+
+## What you need
+
+- **Python 3.11 or later**, from [python.org](https://www.python.org/downloads/).
+- **Node.js 22.13 or later**, with npm. You write Python; Node.js runs [Icode Workshop](https://github.com/IcodeNet/Icode-workshop), the course engine.
+- **Git.**
+- **Ollama**, from [ollama.com/download](https://ollama.com/download), then `ollama pull llama3.2` once (about 2 GB). You need it only to try a real model.
+
+## Start
+
+```sh
+cd course
+npm run setup          # installs the course engine and a private Python environment in course/.venv
+npm run doctor:python  # checks Python, the packages and Ollama
+npm start              # opens the workshop at http://127.0.0.1:5173
+```
+
+Pick a lesson, edit **Your code**, then choose **Run tests**. Your work is saved in `course/.workshop/`, which git ignores. **Reset your code to the starter** brings the starter back and keeps a backup.
+
+## Try a real model
+
+Each lesson ends with a program to run against your local model:
+
+```sh
+cd course
+source .venv/bin/activate                          # Windows: .venv\Scripts\activate
+cd .workshop/tracks/python/playgrounds/01          # the number of the lesson
+python main.py
+```
+
+`llama3.2` is small, so it makes mistakes. That is useful here: you see where each technique helps and where it does not. To try another model, pull it and name it:
+
+```sh
+ollama pull llama3.1:8b
+COURSE_CHAT_MODEL=llama3.1:8b python main.py       # Windows PowerShell: set $env:COURSE_CHAT_MODEL first
+```
+
+## Course commands
+
+From `course/`:
+
+| Command | What it does |
+|---|---|
+| `npm run setup` | Installs the engine and the Python environment |
+| `npm run doctor` | Checks the engine, Node.js and Python |
+| `npm start` | Starts the workshop |
+| `npm run validate` | Checks the course structure and the check questions |
+| `npm test` | Checks that every starter fails and every solution passes |
+| `npm run certificate -- --name "Your name"` | Issues a certificate once every coding task passes |
+
+## Licence
+
+Free to use for learning, not to copy or resell: see [LICENSE](LICENSE). Copyright iCode.net Limited.

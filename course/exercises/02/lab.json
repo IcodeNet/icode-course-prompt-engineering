@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Zero-shot prompts",
+  "description": "Write an instruction with a task, options, format and input, and a parser that refuses to guess.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement build_prompt, parse_label and classify in main.py, then run the tests."
+}

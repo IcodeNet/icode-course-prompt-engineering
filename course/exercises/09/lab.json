@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Measuring a prompt",
+  "description": "Score two prompts on the same cases, read the mistakes, and decide whether to switch.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement leaked, evaluate, score_by_label and worth_switching in main.py, then run the tests."
+}

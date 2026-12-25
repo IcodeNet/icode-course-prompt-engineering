@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Roles, and generating code",
+  "description": "Give the model a role with rules, and run the SQL it writes behind two safety limits.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement build_messages, extract_code, run_query and write_sql in main.py, then run the tests."
+}

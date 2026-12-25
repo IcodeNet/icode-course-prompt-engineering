@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "How a model picks its next word",
+  "description": "Turn a model's scores into probabilities, and see what temperature, top_k and top_p really do.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement complete, softmax, keep_top_k and keep_top_p in main.py, then run the tests."
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Chain-of-thought prompts",
+  "description": "Ask for the working before the answer, and read one number from a long reply.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement step_by_step_prompt, extract_answer and solve in main.py, then run the tests."
+}

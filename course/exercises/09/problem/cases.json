@@ -1,0 +1,14 @@
+[
+  { "text": "Should the shower be cold all morning?", "label": "fix" },
+  { "text": "The television has no sound.", "label": "fix" },
+  { "text": "Do the balcony doors usually refuse to lock?", "label": "fix" },
+  { "text": "There is water coming from under the sink.", "label": "fix" },
+  { "text": "Any chance of an extra pillow?", "label": "bring" },
+  { "text": "We are out of coffee capsules.", "label": "bring" },
+  { "text": "Can someone drop off an iron before six?", "label": "bring" },
+  { "text": "A second blanket would be lovely.", "label": "bring" },
+  { "text": "Where can I park?", "label": "answer" },
+  { "text": "How late is the pool open?", "label": "answer" },
+  { "text": "Do you know a good place for fish nearby?", "label": "answer" },
+  { "text": "I would like to know when we have to check out.", "label": "answer" }
+]

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "title": "Prompt engineering with local models",
+  "repository": "https://github.com/IcodeNet/icode-course-prompt-engineering",
+  "tracks": [
+    {
+      "id": "python",
+      "title": "Python",
+      "language": "Python",
+      "runtime": "python",
+      "description": "Python 3.11 or later with pytest. Lessons use LangChain and a free local model through Ollama.",
+      "setup": "setup:python",
+      "doctor": "doctor:python",
+      "requires": {
+        "tool": "Python",
+        "minVersion": "3.11",
+        "installUrl": "https://www.python.org/downloads/"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "id": "module-01-prompt-engineering",
+      "title": "Module 1 · Prompt engineering",
+      "exercises": [
+        {
+          "id": "how-a-model-picks-its-next-word",
+          "title": "How a model picks its next word",
+          "steps": [
+            "01"
+          ]
+        },
+        {
+          "id": "zero-shot-prompts",
+          "title": "Zero-shot prompts",
+          "steps": [
+            "02"
+          ]
+        },
+        {
+          "id": "one-shot-and-few-shot-prompts",
+          "title": "One-shot and few-shot prompts",
+          "steps": [
+            "03"
+          ]
+        },
+        {
+          "id": "chain-of-thought-prompts",
+          "title": "Chain-of-thought prompts",
+          "steps": [
+            "04"
+          ]
+        },
+        {
+          "id": "self-consistency",
+          "title": "Self-consistency",
+          "steps": [
+            "05"
+          ]
+        },
+        {
+          "id": "prompt-templates-and-chains",
+          "title": "Prompt templates and chains",
+          "steps": [
+            "06"
+          ]
+        },
+        {
+          "id": "summarising-and-answering-from-a-text",
+          "title": "Summarising, and answering from a text",
+          "steps": [
+            "07"
+          ]
+        },
+        {
+          "id": "roles-and-generating-code",
+          "title": "Roles, and generating code",
+          "steps": [
+            "08"
+          ]
+        },
+        {
+          "id": "measuring-a-prompt",
+          "title": "Measuring a prompt",
+          "steps": [
+            "09"
+          ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "10"
+          ]
+        }
+      ]
+    }
+  ]
+}
