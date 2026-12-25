@@ -82,6 +82,24 @@ So the aim is not the most context. It is the **smallest context that contains w
 
 An agent reads its instructions, examples, facts and tool results as context, again and again. If you can build one good context, you can understand an agent. If you cannot, an agent only makes the problem harder to see.
 
+**Definitions to keep.** Come back to this table whenever a lesson uses one of these words.
+
+| Term | Definition | Taught in |
+|---|---|---|
+| Prompt | The text you send to a model to get an answer | Here |
+| Prompt engineering | Planning, writing and testing prompts so that a model's answers reach a set goal, arrive in the format you need, and follow the reasoning steps that the task calls for | Every lesson |
+| In-context learning | A model picking up a task from what is in the prompt, for that one request, with no retraining | Here and lesson 3 |
+| Context engineering | Choosing everything a model reads for one request: what goes in, what stays out, and in what order | Here and lesson 7 |
+| Token | A small piece of text, often a word or part of one, that a model reads and writes as a unit | Lesson 1 |
+| Temperature | A setting that decides how often a model picks a less likely next token. Low is steady, high is varied | Lesson 1 |
+| Zero-shot prompt | An instruction with no worked examples | Lesson 2 |
+| One-shot and few-shot prompts | An instruction with one worked example, or with several | Lesson 3 |
+| Chain-of-thought prompt | A request for the working first and the answer last | Lesson 4 |
+| Self-consistency | Asking the same question several times and keeping the answer that most replies reach | Lesson 5 |
+| Prompt template | A prompt with named gaps that a program fills in each time | Lesson 6 |
+| Grounding | Giving a model the facts and telling it to answer only from them | Lesson 7 |
+| Evaluation | Scoring a prompt on a fixed set of cases with known answers | Lesson 9 |
+
 **What this course does not promise.** No prompt makes a model always right. You will learn to make good answers likely, to notice bad ones, and to put firm limits in code, where they belong.
 
 ## Check questions
