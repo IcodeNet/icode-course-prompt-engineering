@@ -54,6 +54,7 @@ You can start here. Homer AI helps with the theory in lesson 1, but you do not n
 
 ```sh
 cd course
+npm run help     # shows the set-up step by step; it only looks, so run it whenever you are unsure
 npm run setup          # installs the course engine and a private Python environment in course/.venv
 npm run local-model    # gets Ollama and the model ready, or shows how to install Ollama
 npm run doctor:python  # checks Python, the packages and Ollama
@@ -88,6 +89,7 @@ From `course/`:
 
 | Command | What it does |
 |---|---|
+| `npm run help` | A set-up tutorial in the terminal: shows what is done, explains each step and gives the next command. It changes nothing |
 | `npm run setup` | Installs the engine and the Python environment |
 | `npm run doctor` | Checks the engine, Node.js and Python |
 | `npm run local-model` | Gets the free local model ready: starts Ollama and downloads the model, or shows how to install Ollama |

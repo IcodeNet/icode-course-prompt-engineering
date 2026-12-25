@@ -20,6 +20,8 @@ A language model knows a great deal about the world and nothing about your work:
 
 **Before you start:** you need simple Python. The first step, **Start here**, explains all of this with examples.
 
+**Not sure what is set up?** Run `npm run help` in the `course` folder. It shows what is done, explains each step and gives the next command. It changes nothing.
+
 **For the real model:** install [Ollama](https://ollama.com/download), a free program that runs models on your own computer. Then run this once, in the `course` folder. It starts Ollama if needed, downloads the model (about 2 GB), and tells you if something is missing:
 
 ```sh
