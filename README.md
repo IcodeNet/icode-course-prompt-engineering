@@ -48,6 +48,8 @@ npm run doctor:python  # checks Python, the packages and Ollama
 npm start              # opens the workshop at http://127.0.0.1:5173
 ```
 
+Run every `npm` command in the `course` folder. If another program already uses one of the workshop's ports, such as a second course that is still running, `npm start` uses the next free port and prints the address to open.
+
 Pick a lesson, edit **Your code**, then choose **Run tests**. Your work is saved in `course/.workshop/`, which git ignores. **Reset your code to the starter** brings the starter back and keeps a backup.
 
 ## Try a real model
