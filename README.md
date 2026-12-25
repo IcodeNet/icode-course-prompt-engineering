@@ -53,7 +53,8 @@ You can start here. Homer AI helps with the theory in lesson 1, but you do not n
 ## Start
 
 ```sh
-cd course
+git clone https://github.com/IcodeNet/icode-course-prompt-engineering.git
+cd icode-course-prompt-engineering/course
 npm run help     # shows the set-up step by step; it only looks, so run it whenever you are unsure
 npm run setup          # installs the course engine and a private Python environment in course/.venv
 npm run local-model    # gets Ollama and the model ready, or shows how to install Ollama
