@@ -19,3 +19,5 @@ A language model knows a great deal about the world and nothing about your work:
 5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): find the right context among many documents.
 
 **Before you start:** simple Python, and a free model on your own computer. The first step, **Start here**, explains all of this with examples.
+
+**New to Icode Workshop?** Watch the [short video](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-90s.mp4) (1 minute 24 seconds).
