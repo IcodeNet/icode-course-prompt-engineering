@@ -18,6 +18,14 @@ A language model knows a great deal about the world and nothing about your work:
 4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): build an agent in TypeScript, and test it.
 5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): find the right context among many documents.
 
-**Before you start:** simple Python, and a free model on your own computer. The first step, **Start here**, explains all of this with examples.
+**Before you start:** you need simple Python. The first step, **Start here**, explains all of this with examples.
+
+**For the real model:** install [Ollama](https://ollama.com/download), a free program that runs models on your own computer. Then run this once, in the `course` folder. It starts Ollama if needed, downloads the model (about 2 GB), and tells you if something is missing:
+
+```sh
+npm run local-model
+```
+
+You can start without it: the tests use answers written in advance.
 
 **New to Icode Workshop?** Watch the [short video](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-90s.mp4) (1 minute 24 seconds).

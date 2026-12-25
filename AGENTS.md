@@ -35,7 +35,7 @@ Every hands-on step is written in this order:
 6. **Recap:** the module's recap step (`"isRecap": true`): what each step solved, what changes in production, check questions and Further reading.
 
 ## Models, cost and secrets
-- Lessons default to a free local model through Ollama (`ChatOllama`), and read `COURSE_CHAT_MODEL` so a learner can choose another. Say plainly that Ollama is free and local, and name the model that a step recommends.
+- Lessons default to a free local model through Ollama (`ChatOllama`), and read `COURSE_CHAT_MODEL` so a learner can choose another. Say plainly that Ollama is free and local, and name the model that a step recommends. Send learners to `npm run local-model` for the set-up, and not to separate `ollama` commands.
 - No lesson uses a paid provider.
 - Never commit credentials, API keys, tokens, connection strings or private data. Commit `.env.example` placeholders only.
 - Use synthetic data only in examples, fixtures and tests. No real people, customers, employers or phone numbers.

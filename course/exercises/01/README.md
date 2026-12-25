@@ -114,7 +114,7 @@ Open **Your code**. In `main.py`, `make_model` is written for you. Write four fu
 
 Run the tests. They use a fake model with answers written in advance, so they need no Ollama.
 
-**Then try a real model.** Run `ollama pull llama3.2` once (a download of about 2 GB). Your code is saved in `course/.workshop/tracks/python/playgrounds/01/`. In a terminal, from `course/`:
+**Then try a real model.** If you have not done it yet, run `npm run local-model` in `course/`: it gets Ollama and the model ready (a download of about 2 GB, once). Your code is saved in `course/.workshop/tracks/python/playgrounds/01/`. In a terminal, from `course/`:
 
 ```sh
 source .venv/bin/activate
@@ -122,7 +122,7 @@ cd .workshop/tracks/python/playgrounds/01
 python main.py
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. The program asks the same question twice at temperature 0 and twice at 1.2. Compare the pairs. A connection error means Ollama is not running: open the app, or run `ollama serve`.
+On Windows, activate with `.venv\Scripts\activate`. The program asks the same question twice at temperature 0 and twice at 1.2. Compare the pairs. A connection error means Ollama is not running: run `npm run local-model` again.
 
 ## Recap and next
 
