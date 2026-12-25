@@ -21,7 +21,11 @@ Lesson 9       measuring: which prompt is better?
 Recap          the whole picture
 ```
 
-**What you need to know first:** simple Python (functions, lists and dictionaries). You need no machine learning and no maths beyond percentages.
+Lessons 2 to 5 are about how to ask, and lesson 3 is where in-context learning does the work. Lesson 7 is context engineering in use: you choose the facts that the model sees.
+
+**What you need to know first:** simple Python (functions, lists, dictionaries and small classes). You need no machine learning. Lessons 1 and 5 use a little maths, and each explains it with a worked table.
+
+The next page explains the three ideas behind the answer: prompt engineering, in-context learning and context engineering.
 
 ## Theory
 
@@ -34,14 +38,14 @@ Recap          the whole picture
 **Context engineering: what should the model see?** The **context** is everything the model reads for one request. Your instruction is only one part of it:
 
 ```text
-┌──────────── the context ─────────────┐
+┌──────────── the context ──────────────┐
 │ instructions   who you are, the rules │
 │ examples       worked answers         │
 │ facts          the hotel's own guide  │
 │ history        the talk so far        │
 │ tool results   what a program found   │
 │ the question   what the guest asks    │
-└───────────────────┬──────────────────┘
+└───────────────────┬───────────────────┘
                     ▼
                 the answer
 ```
@@ -54,7 +58,7 @@ Recap          the whole picture
 | In-context learning | How does the model pick up my task? | Three sorted messages, then a new one |
 | Context engineering | What should the model see? | The guide's breakfast section, and not the staff rota |
 
-They fit inside each other. In-context learning is the *effect* that makes prompts work. Prompt engineering is writing one part of the context well. Context engineering is the wider job. Anthropic, the company that makes the Claude models, describes it as the natural next step after prompt engineering, in [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents).
+They work together. In-context learning is an *effect*: it lets examples in a prompt teach. Prompt engineering is writing one part of the context well. Context engineering is the wider job. Anthropic, the company that makes the Claude models, describes it as the natural next step after prompt engineering, in [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents).
 
 **Why not send everything?** There are three reasons:
 
@@ -132,7 +136,7 @@ explanation: >-
 
 Your first job is to build a context that fits. `Piece` (a named part of the context) and `estimate_tokens` are written for you. Write two functions in `main.py`, and read `test_main.py` first, because the tests are the specification:
 
-- `choose_pieces(pieces, limit)` keeps every required piece, then adds the optional ones that still fit, in the order given. The most useful piece comes first, so the order is your decision about what matters.
+- `choose_pieces(pieces, limit)` keeps every required piece, then adds the optional ones that still fit, in the order given. The most useful piece comes first, so the order is your decision about what matters. The limit counts the texts only. The headings and the question add a few tokens, so a real program leaves some room.
 - `build_context(pieces, limit)` turns the chosen pieces into one text, each under its own heading.
 
 Press **Run tests**. A starter fails with "Not implemented" until you write the function, so red at the start is normal. **Compare** shows your code beside the solution when you are stuck.
@@ -145,7 +149,7 @@ cd .workshop/tracks/python/playgrounds/00
 python main.py
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. The program asks when breakfast finishes, first with no context and then with yours. The first answer has to be a guess or a refusal. The second should be the hotel's real time, from the same model and the same question. **Experiment:** lower `LIMIT` until the breakfast piece no longer fits, and run it again.
+On Windows, activate with `.venv\Scripts\activate`. The program asks when breakfast finishes, first with no context and then with yours. The first answer has to be a guess or a refusal. The second should be the hotel's real time, from the same model and the same question. **Experiment:** set `LIMIT` to 40 and run it again. Breakfast no longer fits, but the smaller pool piece does. Does the model say that it does not know, or does it use the pool's hours?
 
 ## Recap and next
 

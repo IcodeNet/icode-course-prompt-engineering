@@ -2,6 +2,8 @@
 
 ## Concept
 
+Until now, a person read each reply. In this lesson a program runs it, so a mistake can do damage.
+
 A **role** tells the model who it is for this conversation: "You are a careful database analyst." It sets the tone, the vocabulary and what counts as a good answer.
 
 One of the most useful roles is a programmer. A model can turn "Which guests are in a sea view room?" into a database query. That is powerful and risky at the same time, because the reply is no longer only read. It is **run**.

@@ -42,12 +42,15 @@ assert.deepEqual(ordered, [...ordered].sort(), "course.json must list steps in a
 // terms and shows where the course fits. The course home page (exercises/README.md) says the same in short. On both,
 // the three paragraphs start with these exact words.
 const OPENING = ["**The goal.**", "**The main terms.**", "**Where this course fits.**"];
-const homePage = await readFile(join(root, "exercises", "README.md"), "utf8").catch(() => "");
-for (const words of OPENING) assert.ok(homePage.includes(words), `the course home page, exercises/README.md, needs a paragraph that starts with ${words}`);
+// A paragraph counts only when it starts a line, has text after the words and is not inside a code block.
+const startsWith = (words) => new RegExp(`^${words.replace(/[*.]/g, "\\$&")}\\s+\\S`, "m");
+const withoutCode = (text) => text.replace(/^```[^]*?^```/gm, "");
+const homePage = withoutCode(await readFile(join(root, "exercises", "README.md"), "utf8").catch(() => ""));
+for (const words of OPENING) assert.match(homePage, startsWith(words), `the course home page, exercises/README.md, needs a paragraph that starts with ${words}`);
 const [firstModule] = JSON.parse(await readFile(join(root, "course.json"), "utf8")).modules;
 assert.match(firstModule.title, /^Module 0 · /, "the first module must be the introduction, titled \"Module 0 · ...\"");
-const opening = await readFile(join(root, "exercises", course.ids[0], "README.md"), "utf8");
-for (const words of OPENING) assert.ok(opening.includes(words), `the first step must open the course: add a paragraph that starts with ${words}`);
+const opening = withoutCode(await readFile(join(root, "exercises", course.ids[0], "README.md"), "utf8"));
+for (const words of OPENING) assert.match(opening, startsWith(words), `the first step must open the course: add a paragraph that starts with ${words}`);
 
 const hash = (text) => createHash("sha256").update(text).digest("hex");
 async function authoredHashes(base) {

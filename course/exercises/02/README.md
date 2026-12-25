@@ -2,6 +2,8 @@
 
 ## Concept
 
+Lesson 1 showed that the prompt decides which words are likely. It did not say what to write. Start with the simplest prompt: a clear instruction.
+
 A **zero-shot prompt** gives an instruction and no examples. "Shot" is the research word for an example, so zero-shot means zero examples. The model relies on what it learned in training to understand the task.
 
 It is where every prompt starts: it is short, it is fast, and it tells you how much the model can already do. You add more only when it is not enough.
