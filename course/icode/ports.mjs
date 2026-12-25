@@ -29,14 +29,16 @@ export async function choosePorts(env = process.env, free = isFree) {
   if (env.CODESPACES === "true") return { settings, messages };
   // Never hand out a port that another part of the workshop uses, whether by default or by hand.
   const taken = new Set(PORTS.map(({ name, port }) => Number(env[name] || port)));
+  // A default port that was given by hand to another part is not free, even though nothing listens on it yet.
+  const byHand = new Set(PORTS.filter(({ name }) => env[name]).map(({ name }) => Number(env[name])));
   for (const { name, port, label } of PORTS) {
-    if (env[name] || (await free(port))) continue;
+    if (env[name] || (!byHand.has(port) && (await free(port)))) continue;
     let next = port + 1;
     while (next <= port + TRIES && (taken.has(next) || !(await free(next)))) next++;
     if (next > port + TRIES) throw new Error(`Ports ${port} to ${port + TRIES} are all in use. Close a program that uses one, or set ${name} to a free port.`);
     taken.add(next);
     settings[name] = String(next);
-    messages.push(`Port ${port} is in use by another program, so ${label} uses ${next}.`);
+    messages.push(`Port ${port} is in use, so ${label} uses ${next}.`);
   }
   if (settings.WORKSHOP_UI_PORT) messages.push(`Open http://127.0.0.1:${settings.WORKSHOP_UI_PORT}`);
   return { settings, messages };
