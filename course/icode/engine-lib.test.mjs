@@ -277,12 +277,12 @@ describe("a failed setup", () => {
 });
 
 describe("the launcher", () => {
-  // run.mjs, engine-lib.mjs and python-env.mjs copied into a throwaway course whose engine.json points at a repository that doesn't exist.
+  // run.mjs and the files it imports are copied into a throwaway course whose engine.json points at a repository that doesn't exist.
   const here = dirname(fileURLToPath(import.meta.url));
   const launcher = () => {
     const course = join(dir, "launcher-course");
     mkdirSync(join(course, "icode"), { recursive: true });
-    for (const name of ["run.mjs", "engine-lib.mjs", "python-env.mjs"]) writeFileSync(join(course, "icode", name), readFileSync(join(here, name)));
+    for (const name of ["run.mjs", "engine-lib.mjs", "python-env.mjs", "ports.mjs"]) writeFileSync(join(course, "icode", name), readFileSync(join(here, name)));
     writeFileSync(join(course, "icode", "engine.json"), JSON.stringify({ repository: join(dir, "missing-engine"), commit: second }));
     return course;
   };
