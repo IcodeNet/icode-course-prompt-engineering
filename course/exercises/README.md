@@ -15,7 +15,7 @@ A language model knows a great deal about the world and nothing about your work:
 1. [Homer AI](https://github.com/IcodeNet/homer-ai): what is inside a model. Useful first, not required.
 2. **This course:** ask well, choose the context, check and measure.
 3. [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course): build agents that use tools.
-4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): test those agents.
+4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): build an agent in TypeScript, and test it.
 5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): find the right context among many documents.
 
 **Before you start:** simple Python, and a free model on your own computer. The first step, **Start here**, explains all of this with examples.

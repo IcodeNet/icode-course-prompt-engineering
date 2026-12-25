@@ -4,7 +4,7 @@ A course passes this review before it is listed. The reviewer is someone who has
 
 ## First check: the opening
 
-Read the course as a new learner would, before any code check. After the first step, and before lesson 1, can you answer these four questions?
+Read the course as a new learner would. After the first step, and before lesson 1, can you answer these four questions?
 
 1. What is this course for, and what can I do at the end of it?
 2. What do the main terms mean, in plain English, and how do they differ from each other?
@@ -13,7 +13,7 @@ Read the course as a new learner would, before any code check. After the first s
 
 Open the course home page too, the first screen after `npm start`. It gives the goal, the main terms and the path in short, and the outline is still easy to reach.
 
-If any answer is no, the course is not ready, whatever its other scores. This check is part of the first review of every new course, and is never left for later. An automatic test (`npm test`) checks that the opening exists. Only a reader can tell whether it is any good.
+If any answer is no, the course is not ready, whatever its other scores. An automatic test (`npm test`) checks that the opening exists. Only a reader can tell whether it is any good.
 
 ## How to score
 

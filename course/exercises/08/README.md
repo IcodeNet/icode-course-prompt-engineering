@@ -2,7 +2,7 @@
 
 ## Concept
 
-Until now, a person read each reply. In this lesson a program runs it, so a mistake can do damage.
+Until now, each reply was only text to read, sort or count. In this lesson a program runs it, so a mistake can do damage.
 
 A **role** tells the model who it is for this conversation: "You are a careful database analyst." It sets the tone, the vocabulary and what counts as a good answer.
 
