@@ -25,7 +25,7 @@ Recap          the whole picture
 
 ## Theory
 
-Three terms come up all the time. They sound alike, and they answer different questions.
+**The main terms.** Three terms come up all the time. They sound alike, and they answer different questions.
 
 **Prompt engineering: how do I ask?** A **prompt** is the text you send to a model. Prompt engineering is writing and testing that text so that the answers are good, and stay good. "Tell me about this review" and "Choose one label: positive, negative or mixed" can use the same model and give very different results.
 
@@ -64,14 +64,14 @@ They fit inside each other. In-context learning is the *effect* that makes promp
 
 So the aim is not the most context. It is the **smallest context that contains what the task needs**.
 
-**Where this fits in becoming an AI engineer.** An AI engineer builds products on top of models. They rarely train one. The job is to give the model the right context, connect it to data and tools, test the result and keep it running safely. This course is the base for the rest of the path:
+**Where this course fits.** An AI engineer builds products on top of models. They rarely train one. The job is to give the model the right context, connect it to data and tools, test the result and keep it running safely. This course is the base for the rest of the path:
 
 | Step on the path | What it adds |
 |---|---|
 | [Homer AI](https://github.com/IcodeNet/homer-ai) | What is inside a model. Useful before this course, not required |
 | **This course** | Asking well, choosing the context, checking and measuring |
 | [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course) | Agents: models that use tools, remember and act |
-| [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals) | Testing agents, with larger evaluations and traces |
+| [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals) | Testing an agent: golden sets (cases with trusted answers), model judges and traces |
 | [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs) | Finding the right context among many documents, in the cloud |
 
 An agent reads its instructions, examples, facts and tool results as context, again and again. If you can build one good context, you can understand an agent. If you cannot, an agent only makes the problem harder to see.

@@ -2,6 +2,17 @@
 
 A course passes this review before it is listed. The reviewer is someone who has never seen the course or the Icode Workshop UI. Each review covers both the course and the workshop as a learner meets them, uses the engine commit pinned in `course/icode/engine.json`, and runs at 1366×768 and at one narrow width.
 
+## First check: the opening
+
+Read the course as a new learner would, before any code check. After the first step, and before lesson 1, can you answer these four questions?
+
+1. What is this course for, and what can I do at the end of it?
+2. What do the main terms mean, in plain English, and how do they differ from each other?
+3. How do the lessons lead to the goal?
+4. Where does this course sit on the path to becoming an AI engineer: what comes before it, and what comes next?
+
+If any answer is no, the course is not ready, whatever its other scores. This check is part of the first review of every new course, and is never left for later. An automatic test (`npm test`) checks that the opening exists. Only a reader can tell whether it is any good.
+
 ## How to score
 
 Score each dimension from 1 to 5. Give evidence for each score (a step number or a screen, and what happened) and at least one concrete fix.
@@ -31,4 +42,4 @@ Score each dimension from 1 to 5. Give evidence for each score (a step number or
 
 ## Passing
 
-A course is ready to list when no dimension scores below 3, every high-severity finding is fixed, and every other finding is fixed or recorded as a decision with its reason.
+A course is ready to list when the opening passes the first check, no dimension scores below 3, every high-severity finding is fixed, and every other finding is fixed or recorded as a decision with its reason.

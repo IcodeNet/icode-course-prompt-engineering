@@ -38,6 +38,14 @@ const ordered = [];
 for (const id of course.ids) if (!(await isRecap(id))) ordered.push(id);
 assert.deepEqual(ordered, [...ordered].sort(), "course.json must list steps in ascending ID order (recap steps excepted)");
 
+// A course opens with an introduction, before any lesson: Module 0, whose first step states the goal, explains the main
+// terms and shows where the course fits. The three paragraphs start with these exact words.
+const OPENING = ["**The goal.**", "**The main terms.**", "**Where this course fits.**"];
+const [firstModule] = JSON.parse(await readFile(join(root, "course.json"), "utf8")).modules;
+assert.match(firstModule.title, /^Module 0 · /, "the first module must be the introduction, titled \"Module 0 · ...\"");
+const opening = await readFile(join(root, "exercises", course.ids[0], "README.md"), "utf8");
+for (const words of OPENING) assert.ok(opening.includes(words), `the first step must open the course: add a paragraph that starts with ${words}`);
+
 const hash = (text) => createHash("sha256").update(text).digest("hex");
 async function authoredHashes(base) {
   const result = {};
