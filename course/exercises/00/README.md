@@ -98,6 +98,7 @@ An agent reads its instructions, examples, facts and tool results as context, ag
 | Self-consistency | Asking the same question several times and keeping the answer that most replies reach | Lesson 5 |
 | Prompt template | A prompt with named gaps that a program fills in each time | Lesson 6 |
 | Grounding | Giving a model the facts and telling it to answer only from them | Lesson 7 |
+| Role | A description of who the model should act as, which sets the style of its answers | Lesson 8 |
 | Evaluation | Scoring a prompt on a fixed set of cases with known answers | Lesson 9 |
 
 **What this course does not promise.** No prompt makes a model always right. You will learn to make good answers likely, to notice bad ones, and to put firm limits in code, where they belong.
