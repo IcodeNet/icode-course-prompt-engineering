@@ -1,6 +1,16 @@
 # Prompt engineering with local models
 
-A hands-on course on why prompts work, for people who can read simple Python. You learn the theory of each technique, build it in a few short functions, then try it on a free model that runs on your own computer.
+A language model knows a lot about the world and nothing about your work. This course teaches you what to put in front of a model, how to ask, and how to check that it worked.
+
+**The goal:** take a vague task, turn it into a reliable request to a model, check what comes back, and show with numbers that it works.
+
+It covers three ideas that are easy to mix up:
+
+- **Prompt engineering:** how to word the request.
+- **In-context learning:** how a model picks up a task from what is in the prompt, with no training.
+- **Context engineering:** how to choose everything the model sees: instructions, examples, facts and history.
+
+It is for people who can read simple Python. You learn the theory of each technique, build it in a few short functions, then try it on a free model that runs on your own computer.
 
 There is **no account, no API key and no charge**. The models run through [Ollama](https://ollama.com/download), and what you type stays on your machine. The tests use a fake model with answers written in advance, so they run without Ollama too.
 
@@ -8,6 +18,7 @@ There is **no account, no API key and no charge**. The models run through [Ollam
 
 | # | Lesson | The idea | You build |
 |---|---|---|---|
+| – | Start here | The goal, the three ideas and the path | A context that fits a limit |
 | 1 | How a model picks its next word | Tokens, temperature, top_k and top_p | The sampling maths, in plain Python |
 | 2 | Zero-shot prompts | An instruction with no examples | A clear prompt, and a parser that refuses to guess |
 | 3 | One-shot and few-shot prompts | Learning from examples in the prompt | Balanced examples, written as a conversation |
@@ -30,7 +41,7 @@ This course is an early step on the iCode path to becoming an expert AI engineer
 4. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): build an agent and test it with golden sets (cases with trusted answers), model judges and traces. The code is in TypeScript.
 5. [Azure AI Search for Apps and Agents](https://github.com/IcodeNet/senior-ai-engineer-labs): search and grounded answers on a cloud service.
 
-You can start here. Homer AI helps with the theory in lesson 1, but you do not need it.
+You can start here. Homer AI helps with the theory in lesson 1, but you do not need it. The introduction explains what an AI engineer does and what each course adds.
 
 ## What you need
 

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Start here: the goal, the ideas and the path",
+  "description": "What the course is for, what prompt engineering, in-context learning and context engineering mean, and how to build a context that fits.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement choose_pieces and build_context in main.py, then run the tests."
+}

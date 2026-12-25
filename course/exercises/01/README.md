@@ -2,6 +2,8 @@
 
 ## Concept
 
+The introduction showed that a model answers from what it is given. This lesson looks at how it turns that text into an answer. You will use this picture in every lesson that follows.
+
 A **large language model** (LLM) does one thing: given some text, it predicts what comes next. It adds one small piece, reads the whole text again, and adds the next. A chat, a summary and a translation are all built from that single step.
 
 Two ideas follow, and the whole course rests on them:
