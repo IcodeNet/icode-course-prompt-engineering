@@ -162,9 +162,10 @@ Your first job is to build a context that fits. `Piece` (a named part of the con
 
 Press **Run tests**. A starter fails with "Not implemented" until you write the function, so red at the start is normal. **Compare** shows your code beside the solution when you are stuck.
 
-**Then see why it matters.** With Ollama running, and `ollama pull llama3.2` done once, open a terminal in the `course` folder:
+**Then see why it matters.** This part uses a real model, through [Ollama](https://ollama.com/download), a free program that runs models on your own computer. Leave the terminal that runs `npm start` open. Open a second one, and go to the `course` folder in it. The first command gets Ollama and the model ready, and shows what to install if something is missing:
 
 ```sh
+npm run local-model
 source .venv/bin/activate
 cd .workshop/tracks/python/playgrounds/00
 python main.py

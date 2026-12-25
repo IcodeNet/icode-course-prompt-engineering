@@ -48,13 +48,16 @@ You can start here. Homer AI helps with the theory in lesson 1, but you do not n
 - **Python 3.11 or later**, from [python.org](https://www.python.org/downloads/).
 - **Node.js 22.13 or later**, with npm. You write Python; Node.js runs [Icode Workshop](https://github.com/IcodeNet/Icode-workshop), the course engine.
 - **Git.**
-- **Ollama**, from [ollama.com/download](https://ollama.com/download), then `ollama pull llama3.2` once (about 2 GB). You need it only to try a real model.
+- **Ollama**, from [ollama.com/download](https://ollama.com/download), to try a real model. `npm run local-model` then downloads the model (about 2 GB, once). The tests do not need it.
 
 ## Start
 
 ```sh
-cd course
+git clone https://github.com/IcodeNet/icode-course-prompt-engineering.git
+cd icode-course-prompt-engineering/course
+npm run help     # shows the set-up step by step; it only looks, so run it whenever you are unsure
 npm run setup          # installs the course engine and a private Python environment in course/.venv
+npm run local-model    # gets Ollama and the model ready, or shows how to install Ollama
 npm run doctor:python  # checks Python, the packages and Ollama
 npm start              # opens the workshop at http://127.0.0.1:5173
 ```
@@ -87,8 +90,11 @@ From `course/`:
 
 | Command | What it does |
 |---|---|
+| `npm run help` | A set-up tutorial in the terminal: shows what is done, explains each step and gives the next command. It changes nothing |
 | `npm run setup` | Installs the engine and the Python environment |
 | `npm run doctor` | Checks the engine, Node.js and Python |
+| `npm run local-model` | Gets the free local model ready: starts Ollama and downloads the model, or shows how to install Ollama |
+| `npm run doctor:python` | Checks Python, the packages, and whether Ollama and the model are ready |
 | `npm start` | Starts the workshop |
 | `npm run validate` | Checks the course structure and the check questions |
 | `npm test` | Checks that every starter fails and every solution passes |
