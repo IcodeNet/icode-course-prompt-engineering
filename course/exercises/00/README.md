@@ -70,6 +70,25 @@ They work together. In-context learning is an *effect*: it lets examples in a pr
 
 So the aim is not the most context. It is the **smallest context that contains what the task needs**.
 
+**Definitions to keep.** Come back to this table whenever a word is unclear. Each lesson explains its own terms in full.
+
+| Term | Definition | Lesson |
+|---|---|---|
+| Prompt | Everything you write to a model in one request | Start here |
+| Prompt engineering | Planning, writing and testing that text until the answers do the job you need, such as working out a bill or sorting messages | All |
+| In-context learning | Picking up a task from the prompt alone, with no change to the model | 3 |
+| Context engineering | Choosing which information the model sees for each request, and in what order | Start here, 7 |
+| Token | A small piece of text, the unit that a model reads and writes | 1 |
+| Temperature | A setting that makes the choice of the next token safer (low) or more varied (high) | 1 |
+| Zero-shot prompt | An instruction with no worked examples | 2 |
+| One-shot and few-shot prompts | An instruction with one worked example, or with several | 3 |
+| Chain-of-thought prompt | A request for the working first and the answer last | 4 |
+| Self-consistency | Asking the same question several times and keeping the most common answer | 5 |
+| Prompt template | A prompt with gaps that your program fills in | 6 |
+| Grounding | Making the model answer from a text that you supply | 7 |
+| Role | A description of who the model should act as | 8 |
+| Evaluation | Scoring a prompt on cases whose right answers are already known | 9 |
+
 **Where this course fits.** An AI engineer builds products on top of models. They rarely train one. The job is to give the model the right context, connect it to data and tools, test the result and keep it running safely. This course is the base for the rest of the path:
 
 | Step on the path | What it adds |
