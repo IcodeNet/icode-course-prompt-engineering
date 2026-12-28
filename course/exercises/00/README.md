@@ -60,7 +60,7 @@ The next page explains the three ideas behind the answer: prompt engineering, in
 | In-context learning | How does the model pick up my task? | Three sorted messages, then a new one |
 | Context engineering | What should the model see? | The guide's breakfast section, and not the staff rota |
 
-They work together. In-context learning is an *effect*: it lets examples in a prompt teach. Prompt engineering is writing one part of the context well. Context engineering is the wider job. Anthropic, the company that makes the Claude models, describes it as the natural next step after prompt engineering, in [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents).
+They work together. In-context learning is an *effect*: it lets examples in a prompt teach. Prompt engineering is writing one part of the context well. Context engineering is the wider job. Anthropic, the company that makes the Claude models, describes it as the natural next step after prompt engineering, in [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
 
 **Why not send everything?** There are three reasons:
 

@@ -57,7 +57,7 @@ explanation: >-
 ## Further reading
 
 - [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165): the GPT-3 paper, on learning from examples in a prompt.
-- [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), and [Lost in the Middle](https://arxiv.org/abs/2307.03172): choosing what a model sees, and why more is not always better.
+- [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents), and [Lost in the Middle](https://arxiv.org/abs/2307.03172): choosing what a model sees, and why more is not always better.
 - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903), and [Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916).
 - [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171).
 - [Rethinking the Role of Demonstrations](https://arxiv.org/abs/2202.12837) and [Calibrate Before Use](https://arxiv.org/abs/2102.09690): what examples really teach, and how they mislead.
